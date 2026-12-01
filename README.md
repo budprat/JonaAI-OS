@@ -6,6 +6,8 @@ JonaAI turns a plain-language question — *"Show NDVI change for this farm over
 
 Last updated: 2026-11-11
 
+JonaAI is co-founded by Prateek Budhwar and Himanshu Bhatia. Hosted product: https://jonaai.nu-ai.org/ (sign-in required).
+
 ---
 
 ## Table of Contents
