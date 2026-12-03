@@ -97,7 +97,7 @@ stac_validator==3.10.2
 geojson-pydantic==2.1.0
 
 # ===== Image Processing =====
-pillow==12.1.0
+pillow==13.0.0
 
 # ===== GeoAI Model Inference =====
 onnxruntime>=1.16.0

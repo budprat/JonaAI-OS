@@ -101,7 +101,7 @@ packaging==26.0
 pandas==2.3.3
 partd==1.4.2
 pendulum==3.2.0
-pillow==12.1.0
+pillow==13.0.0
 planetary-computer==1.0.0
 pluggy==1.6.0
 postgrest==2.28.3
