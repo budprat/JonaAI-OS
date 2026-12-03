@@ -23,7 +23,7 @@ h11==0.16.0
 # ===== AI / Agent SDK =====
 anthropic==0.79.0
 claude-agent-sdk==0.2.173
-mcp==1.26.0
+mcp==1.30.0
 httpx-sse==0.4.3
 
 # ===== Supabase (multi-user auth + database) =====
