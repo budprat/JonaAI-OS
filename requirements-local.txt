@@ -107,7 +107,7 @@ geopy==2.4.1
 geographiclib==2.1
 
 # ===== Data Formats & IO =====
-pyarrow==23.0.0
+pyarrow==26.0.1
 fsspec==2026.2.0
 
 # ===== HTTP / Async =====
