@@ -115,7 +115,7 @@ aiohttp==3.13.3
 aiohappyeyeballs==2.6.1
 aiosignal==1.4.0
 requests==2.32.5
-urllib3==2.6.3
+urllib3==2.8.1
 
 # ===== Templating & Serialization =====
 Jinja2==3.1.6
